@@ -34,7 +34,14 @@ export default function BygDinKage() {
 
   // Handler for clicking a highlighted SVG path
   const handleSvgSectionClick = (pathId) => {
-    if (selectedRecipe && highlightedType && pathId.includes(highlightedType)) {
+    // Special logic: treat fill-# as 'filling' for interactivity
+    const isFilling = pathId.startsWith("fill-");
+    if (
+      selectedRecipe &&
+      highlightedType &&
+      (pathId.includes(highlightedType) ||
+        (isFilling && highlightedType === "filling"))
+    ) {
       setColoredSections((prev) => ({
         ...prev,
         [pathId]: selectedRecipe.colorCode,
@@ -44,12 +51,21 @@ export default function BygDinKage() {
 
   // Helper: get fill color for a path
   const getPathFill = (pathId, defaultFill) => {
+    // Special logic: treat fill-# as 'filling' for coloring
+    if (pathId.startsWith("fill-") && coloredSections[pathId]) {
+      return coloredSections[pathId];
+    }
     return coloredSections[pathId] || defaultFill || "white";
   };
 
   // Helper: get highlight style for a path
   const getHighlightStyle = (pathId) => {
-    if (highlightedType && pathId.includes(highlightedType)) {
+    // Special logic: treat fill-# as 'filling' for highlight
+    if (
+      highlightedType &&
+      (pathId.includes(highlightedType) ||
+        (pathId.startsWith("fill-") && highlightedType === "filling"))
+    ) {
       return { filter: "drop-shadow(0 0 6px #ffb347)", cursor: "pointer" };
     }
     return {};
