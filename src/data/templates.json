@@ -1,0 +1,38 @@
+[
+  {
+    "id": "kagelag-mousselag",
+    "name": "1x kagelag, 2x mousselag",
+    "layers": [
+      "kagelag",
+      "mousselag",
+      "mousselag"
+    ],
+    "svg": "template_1.svg",
+    "description": "Lagkage med ét kagelag og to mousselag."
+  },
+  {
+    "id": "lagkage-2xkage-2xfyld-2xmousse",
+    "name": "Lagkage med 2x kage, 2x fyld og 2x mousser",
+    "layers": [
+      "kagelag",
+      "kagelag",
+      "fyld",
+      "fyld",
+      "mousselag",
+      "mousselag"
+    ],
+    "svg": "template_2.svg",
+    "description": "Lagkage med to kagelag, to fyld og to mousser."
+  },
+  {
+    "id": "moussekage-mouse-center",
+    "name": "Moussekage med fyld og kagebund",
+    "layers": [
+      "kagelag",
+      "mousselag",
+      "fyld or moussecenter"
+    ],
+    "svg": "template_3.svg",
+    "description": "Moussekage med ét kagelag, mousse omkrans og fyld/mouse center."
+  }
+]

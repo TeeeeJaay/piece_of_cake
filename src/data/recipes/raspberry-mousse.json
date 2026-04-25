@@ -1,0 +1,18 @@
+{
+  "id": "raspberry-mousse",
+  "navn": "Hindbær mousse",
+  "type": "mousse",
+  "farvekode": "#f4c2c2",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Fløde", "amount": "250 ml" },
+    { "item": "Mascarpone", "amount": "250 g" },
+    { "item": "Hindbær pulver", "amount": "50 g" },
+    { "item": "Sukker", "amount": "50 g" }
+  ],
+  "fremgangsmaade": [
+    "Pisk fløde til stive toppe",
+    "Bland mascarpone med hindbær pulver og sukker",
+    "Fold fløden ind forsigtigt"
+  ]
+}

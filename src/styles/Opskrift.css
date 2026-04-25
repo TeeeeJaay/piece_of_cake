@@ -1,0 +1,265 @@
+.opskrift-page {
+  width: 100%;
+}
+
+.opskrift-header {
+  margin-bottom: 2rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: var(--primary-color);
+  text-decoration: none;
+  padding: 0.5rem 0;
+  transition: all 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--secondary-color);
+  transform: translateX(-4px);
+}
+
+.opskrift-container {
+  background-color: var(--bg-white);
+  border-radius: var(--radius-large);
+  padding: 2rem;
+  box-shadow: var(--shadow-light);
+  max-width: 900px;
+}
+
+.opskrift-container h1 {
+  margin-bottom: 1.5rem;
+  color: var(--text-dark);
+}
+
+/* Recipe Timing */
+.recipe-timing {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.timing-item {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.timing-item .label {
+  font-weight: 600;
+  color: var(--text-dark);
+  min-width: 100px;
+}
+
+.timing-item .value {
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Recipe Section */
+.recipe-section {
+  margin-bottom: 2.5rem;
+}
+
+.recipe-section h2 {
+  margin-bottom: 1.5rem;
+  color: var(--accent-brown);
+  font-size: 1.3rem;
+}
+
+/* Ingredients Tabs */
+.ingredient-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.tab-btn {
+  padding: 0.75rem 1.5rem;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: var(--text-light);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  color: var(--primary-color);
+  border-bottom-color: var(--primary-color);
+}
+
+.tab-btn:hover:not(.active) {
+  color: var(--text-dark);
+}
+
+/* Ingredients Content */
+.tab-content {
+  margin-bottom: 1.5rem;
+}
+
+.ingredients-total,
+.ingredients-separate {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ingredient-block {
+  padding: 1rem;
+  background-color: var(--bg-light);
+  border-radius: var(--radius-medium);
+}
+
+.ingredient-block h4 {
+  margin-bottom: 0.75rem;
+  color: var(--accent-brown);
+  font-size: 0.95rem;
+}
+
+.ingredients-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ingredients-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+.ingredients-list input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.ingredients-list label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+  cursor: pointer;
+  padding: 0.4rem;
+  border-radius: var(--radius-small);
+  transition: background-color 0.2s ease;
+}
+
+.ingredients-list label:hover {
+  background-color: rgba(139, 90, 60, 0.05);
+}
+
+.ingredients-list label .item {
+  flex: 1;
+}
+
+.ingredients-list label .amount {
+  color: var(--text-light);
+  font-weight: 600;
+  min-width: 80px;
+  text-align: right;
+}
+
+/* Instructions */
+.instructions-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.instruction-block {
+  padding: 1.5rem;
+  background-color: var(--bg-light);
+  border-radius: var(--radius-medium);
+  border-left: 4px solid var(--accent-pink);
+}
+
+.instruction-block h3 {
+  margin-bottom: 1rem;
+  color: var(--accent-brown);
+  font-size: 1rem;
+}
+
+.instruction-steps {
+  list-style: decimal;
+  list-style-position: inside;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+}
+
+.instruction-steps li {
+  line-height: 1.6;
+  padding-left: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .opskrift-container {
+    padding: 1.5rem;
+  }
+
+  .recipe-timing {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .timing-item {
+    flex-wrap: wrap;
+  }
+
+  .ingredient-tabs {
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    flex: 1;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .ingredient-block,
+  .instruction-block {
+    padding: 1rem;
+  }
+
+  .instruction-block h3,
+  .ingredient-block h4 {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .opskrift-container {
+    padding: 1rem;
+  }
+
+  .opskrift-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .ingredients-list label {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ingredients-list label .amount {
+    text-align: left;
+    margin-top: 0.25rem;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "salted-caramel",
+  "navn": "Saltkaramel",
+  "type": "filling",
+  "farvekode": "#c18b4a",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Sukker", "amount": "250 g" },
+    { "item": "Smør", "amount": "100 g" },
+    { "item": "Fløde", "amount": "200 ml" },
+    { "item": "Salt", "amount": "1 tsk" }
+  ],
+  "fremgangsmaade": [
+    "Karamelliser sukker",
+    "Tilsæt smør og derefter fløde",
+    "Rør salt i og afkøl"
+  ]
+}

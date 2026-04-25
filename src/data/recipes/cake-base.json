@@ -1,0 +1,20 @@
+{
+  "id": "cake-base",
+  "navn": "Lagkagebund",
+  "type": "base",
+  "farvekode": "#d8c6a3",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Mel", "amount": "300 g" },
+    { "item": "Sukker", "amount": "200 g" },
+    { "item": "Smør", "amount": "200 g" },
+    { "item": "Æg", "amount": "4 stk" },
+    { "item": "Bagepulver", "amount": "2 tsk" }
+  ],
+  "fremgangsmaade": [
+    "Pisk smør og sukker luftigt",
+    "Tilsæt æg et ad gangen",
+    "Vend mel og bagepulver i",
+    "Bag ved 180C i 30-35 minutter"
+  ]
+}

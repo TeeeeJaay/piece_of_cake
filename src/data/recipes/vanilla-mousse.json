@@ -1,0 +1,19 @@
+{
+  "id": "vanilla-mousse",
+  "navn": "Vanilje mousse",
+  "type": "mousse",
+  "farvekode": "#f2efe4",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Fløde", "amount": "250 ml" },
+    { "item": "Mascarpone", "amount": "250 g" },
+    { "item": "Vanilje stang", "amount": "1" },
+    { "item": "Sukker", "amount": "50 g" }
+  ],
+  "fremgangsmaade": [
+    "Skrab vanilje ud af stangen",
+    "Pisk fløde til stive toppe",
+    "Bland mascarpone med vanilje og sukker",
+    "Fold fløden forsigtigt ind"
+  ]
+}

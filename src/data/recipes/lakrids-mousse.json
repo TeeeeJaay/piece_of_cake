@@ -1,0 +1,24 @@
+{
+  "id": "lakrids-mousse",
+  "navn": "Lakridsmousse",
+  "type": "mousse",
+  "farvekode": "#3b3442",
+  "kilde": "https://dittejulie.dk/klub-ditte-julie/lakridsmoussekager/",
+  "ingredienser": [
+    { "item": "Husblas", "amount": "8 blade" },
+    { "item": "Lakridssirup", "amount": "200 g" },
+    { "item": "Lyst rørsukker", "amount": "100 g" },
+    { "item": "Citroner, saft", "amount": "2 stk" },
+    { "item": "Skyr, neutral", "amount": "3 dl" },
+    { "item": "Piskefløde", "amount": "5 dl" }
+  ],
+  "fremgangsmaade": [
+    "Udblød husblas i rigeligt koldt vand i ca. 10 minutter.",
+    "Kom lakridssirup, sukker og citronsaft i en gryde og bring i kog.",
+    "Kom den udblødte husblas op i den lune lage. Lad lagen køle kort og rør herefter skyr ud heri.",
+    "Pisk fløde til en let skum og vend forsigtigt i lakridsblandingen over 3 omgange.",
+    "Kom evt. moussen i en sprøjtepose, så den er lettere at fordele i silikoneformen.",
+    "Fordel lakridsmoussen i en By Ditte Julie silikoneform (6 store huller): ca. 1 cm mousse i hvert hul, læg en rouladebund i hver, læg endnu et lag mousse og en rouladebund igen.",
+    "Fyld formen op med lakridsmousse, placér til sidst en mørdejsbund, pres bunden let ned, skrab overskydende mousse af med en kagespartel, og frys minimum natten over."
+  ]
+}

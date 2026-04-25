@@ -1,0 +1,17 @@
+{
+  "id": "passion-compote",
+  "navn": "Passionfruit kompot",
+  "type": "filling",
+  "farvekode": "#ffb347",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Passionfruit", "amount": "500 g" },
+    { "item": "Sukker", "amount": "100 g" },
+    { "item": "Citron", "amount": "1 stk" }
+  ],
+  "fremgangsmaade": [
+    "Skær passionfruit over og skrab indholdet ud",
+    "Kog med sukker",
+    "Smag til med citronsaft"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "sponge-cake",
+  "navn": "Madelkage",
+  "type": "base",
+  "farvekode": "#e0c9a1",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Mel", "amount": "200 g" },
+    { "item": "Sukker", "amount": "150 g" },
+    { "item": "Æg", "amount": "3 stk" },
+    { "item": "Smør", "amount": "100 g" }
+  ],
+  "fremgangsmaade": [
+    "Pisk æg og sukker luftigt",
+    "Vend mel og smør i",
+    "Bag ved 190C i 20-25 minutter"
+  ]
+}

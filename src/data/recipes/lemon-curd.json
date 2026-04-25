@@ -1,0 +1,26 @@
+{
+  "id": "lemon-curd",
+  "navn": "Lemon curd",
+  "type": "filling",
+  "farvekode": "#f9e88d",
+  "kilde": "maja vase",
+  "ingredienser": [
+    { "item": "Æg", "amount": "2 stk" },
+    { "item": "Æggeblommer", "amount": "2 stk" },
+    { "item": "Sukker", "amount": "100 g" },
+    { "item": "Citronsaft", "amount": "1 dl (ca. 2–3 citroner)" },
+    { "item": "Citronskal, fintrevet", "amount": "1 tsk" },
+    { "item": "Smør", "amount": "75 g" },
+    { "item": "Husblas", "amount": "2 blade" }
+  ],
+  "fremgangsmaade": [
+    "Udblød husblas i koldt vand.",
+    "Pisk æg, æggeblommer, sukker, citronsaft og skal sammen.",
+    "Varm op under konstant omrøring til den tykner (ca. 82–84°C).",
+    "Tag af varmen.",
+    "Rør husblas i.",
+    "Rør smør i lidt ad gangen.",
+    "Hæld i en 16 cm ring (3–4 mm tyk).",
+    "Frys helt."
+  ]
+}

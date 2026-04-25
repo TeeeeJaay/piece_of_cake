@@ -1,0 +1,18 @@
+{
+  "id": "white-chocolate-mousse",
+  "navn": "Hvid chokolade mousse",
+  "type": "mousse",
+  "farvekode": "#f8f3df",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Fløde", "amount": "250 ml" },
+    { "item": "Hvid chokolade", "amount": "200 g" },
+    { "item": "Smør", "amount": "50 g" },
+    { "item": "Sukker", "amount": "30 g" }
+  ],
+  "fremgangsmaade": [
+    "Smelt chokoladen med smør i vandbad",
+    "Pisk fløde til stive toppe",
+    "Fold fløden ind i afkølet chokolade"
+  ]
+}

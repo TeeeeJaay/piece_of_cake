@@ -1,0 +1,21 @@
+{
+  "id": "liquorice-frangipane",
+  "navn": "Lakrids frangipane",
+  "type": "base",
+  "farvekode": "#e5d3b3",
+  "kilde": "maja vase",
+  "ingredienser": [
+    { "item": "Mandelmel", "amount": "40 g" },
+    { "item": "Sukker", "amount": "40 g" },
+    { "item": "Smør (blødt)", "amount": "40 g" },
+    { "item": "Lakrids pulver", "amount": "1/2 tsk" },
+    { "item": "Salt", "amount": "1 nip" },
+    { "item": "Æg", "amount": "ca. 2/3 stk" }
+  ],
+  "fremgangsmaade": [
+    "Rør alt sammen til en cremet masse.",
+    "Smør et tyndt lag (5–8 mm) ovenpå blondien.",
+    "Bag 15 min ved 175°C.",
+    "Afkøl helt."
+  ]
+}

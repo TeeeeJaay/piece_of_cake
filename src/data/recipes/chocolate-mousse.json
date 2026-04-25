@@ -1,0 +1,19 @@
+{
+  "id": "chocolate-mousse",
+  "navn": "Chokolade mousse",
+  "type": "mousse",
+  "farvekode": "#5a3a35",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Mørk chokolade", "amount": "250 g" },
+    { "item": "Fløde", "amount": "250 ml" },
+    { "item": "Æg", "amount": "3 stk" },
+    { "item": "Sukker", "amount": "50 g" }
+  ],
+  "fremgangsmaade": [
+    "Smelt chokoladen",
+    "Pisk fløde let",
+    "Pisk æg og sukker til skum",
+    "Fold det hele forsigtigt sammen"
+  ]
+}

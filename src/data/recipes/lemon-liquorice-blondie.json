@@ -1,0 +1,25 @@
+{
+  "id": "lemon-liquorice-blondie",
+  "navn": "Citron lakrids blondie",
+  "type": "base",
+  "farvekode": "#f7e7b7",
+  "kilde": "maja vase",
+  "ingredienser": [
+    { "item": "Hvid chokolade", "amount": "150 g" },
+    { "item": "Smør", "amount": "75 g" },
+    { "item": "Æg", "amount": "2 stk" },
+    { "item": "Sukker", "amount": "140 g" },
+    { "item": "Hvedemel", "amount": "40 g" },
+    { "item": "Citronskal", "amount": "1 tsk" },
+    { "item": "Lakrids pulver", "amount": "3/4 tsk" },
+    { "item": "Salt", "amount": "1 nip" }
+  ],
+  "fremgangsmaade": [
+    "Smelt chokolade + smør over vandbad.",
+    "Rør æg og sukker sammen (ikke pisket luftigt).",
+    "Rør chokolade i.",
+    "Vend mel, citronskal, lakrids og salt i.",
+    "Bag i 18 cm ring ved 175°C i ca. 25 min.",
+    "Afkøl helt."
+  ]
+}

@@ -1,0 +1,8 @@
+<svg width="402" height="307" viewBox="0 0 402 307" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path id="cake-1" fill="white" stroke="black" stroke-width="2.5" stroke-dasharray="25,15" d="M69.2535 260.374L399.81 305.274L396.795 241.105L69.2535 194.279V260.374Z"/>
+  <path id="fill-1" fill="white" stroke="black" stroke-width="2.5" stroke-dasharray="25,15" d="M69.2535 192.779L396.795 238.779V180.779L69.2535 135.279V192.779Z"/>
+  <g id="mousse-1" fill="white" stroke="black" stroke-width="2.5" stroke-dasharray="25,15">
+    <path d="M1.25348 57.6436V251.016L67.1971 259.88V193.785V133.085L395.408 180.344L392.577 120.078L1.25348 57.6436Z" />
+    <path d="M1.25348 57.6436L392.577 120.078L144.421 1.2793C74.971 8.05552 44.6219 21.5139 1.25348 57.6436Z"/>
+  </g>
+</svg>

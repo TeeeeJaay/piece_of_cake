@@ -1,0 +1,20 @@
+{
+  "id": "brownie",
+  "navn": "Brownie",
+  "type": "base",
+  "farvekode": "#5a2e2b",
+  "kilde": "",
+  "ingredienser": [
+    { "item": "Mørk chokolade", "amount": "300 g" },
+    { "item": "Smør", "amount": "200 g" },
+    { "item": "Sukker", "amount": "250 g" },
+    { "item": "Æg", "amount": "4 stk" },
+    { "item": "Mel", "amount": "100 g" }
+  ],
+  "fremgangsmaade": [
+    "Smelt chokolade og smør",
+    "Pisk sukker og æg sammen",
+    "Vend mel i",
+    "Bag ved 180C i 25-30 minutter"
+  ]
+}
