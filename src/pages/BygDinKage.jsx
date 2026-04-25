@@ -11,7 +11,6 @@ export default function BygDinKage() {
   const [selectedLayers, setSelectedLayers] = useState([
     { id: `layer-0`, recipeId: "brownie", portions: 8 },
   ]);
-  const [portions, setPortions] = useState(8);
 
   const template = getTemplate(templateId);
   const allRecipes = Object.values(recipes).flat();
@@ -22,71 +21,73 @@ export default function BygDinKage() {
       .filter(Boolean);
   }, [selectedLayers, allRecipes]);
 
-  const addLayer = (recipeId) => {
-    setSelectedLayers((prev) => [
-      ...prev,
-      { id: `layer-${Date.now()}`, recipeId, portions },
-    ]);
-  };
-
-  const removeLayer = (layerId) => {
-    setSelectedLayers((prev) => prev.filter((l) => l.id !== layerId));
-  };
-
-  const updateLayerRecipe = (layerId, recipeId) => {
-    setSelectedLayers((prev) =>
-      prev.map((l) => (l.id === layerId ? { ...l, recipeId } : l)),
-    );
-  };
-
   return (
     <div className="byg-din-kage-page">
       <div className="builder-grid">
         {/* Left: Ingredients List */}
-        <aside className="ingredients-sidebar">
-          <h2>Elementer</h2>
+        <aside className="recipes-sidebar">
+          <h2>Opskrifter</h2>
+          <button
+            className="add-recipe-btn"
+            title="Tilføj ny opskrift"
+            style={{ marginBottom: "0.7rem" }}
+          >
+            + Tilføj ny opskrift
+          </button>
 
-          <div className="ingredients-category">
-            <h3>🍧 Mouser</h3>
-            <div className="ingredients-list">
+          <div className="recipes-category">
+            <h3 style={{ marginTop: "1rem" }}>Mouser</h3>
+            <div className="recipes-table">
               {getRecipesByCategory("mousse").map((r) => (
-                <button
+                <div
                   key={r.id}
-                  className="ingredient-btn"
-                  onClick={() => addLayer(r.id)}
+                  className="recipe-item"
+                  style={{ cursor: "pointer" }}
                 >
-                  + {r.name}
-                </button>
+                  <span
+                    className="recipe-swatch"
+                    style={{ backgroundColor: r.colorCode || "transparent" }}
+                  />
+                  <span className="recipe-name">{r.name}</span>
+                </div>
               ))}
             </div>
           </div>
 
-          <div className="ingredients-category">
-            <h3>🎂 Kager</h3>
-            <div className="ingredients-list">
+          <div className="recipes-category">
+            <h3 style={{ marginTop: "1rem" }}>Kager</h3>
+            <div className="recipes-table">
               {getRecipesByCategory("base").map((r) => (
-                <button
+                <div
                   key={r.id}
-                  className="ingredient-btn"
-                  onClick={() => addLayer(r.id)}
+                  className="recipe-item"
+                  style={{ cursor: "pointer" }}
                 >
-                  + {r.name}
-                </button>
+                  <span
+                    className="recipe-swatch"
+                    style={{ backgroundColor: r.colorCode || "transparent" }}
+                  />
+                  <span className="recipe-name">{r.name}</span>
+                </div>
               ))}
             </div>
           </div>
 
-          <div className="ingredients-category">
-            <h3>💧 Fyld</h3>
-            <div className="ingredients-list">
+          <div className="recipes-category">
+            <h3 style={{ marginTop: "1rem" }}>Fyld</h3>
+            <div className="recipes-table">
               {getRecipesByCategory("filling").map((r) => (
-                <button
+                <div
                   key={r.id}
-                  className="ingredient-btn"
-                  onClick={() => addLayer(r.id)}
+                  className="recipe-item"
+                  style={{ cursor: "pointer" }}
                 >
-                  + {r.name}
-                </button>
+                  <span
+                    className="recipe-swatch"
+                    style={{ backgroundColor: r.colorCode || "transparent" }}
+                  />
+                  <span className="recipe-name">{r.name}</span>
+                </div>
               ))}
             </div>
           </div>
