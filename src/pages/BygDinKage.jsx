@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect, useRef } from "react";
 import { useSearchParams, Link } from "react-router-dom";
 import { recipes, getRecipesByCategory } from "../data/recipes";
 import { getTemplate } from "../data/templates";
@@ -178,7 +178,7 @@ export default function BygDinKage() {
             margin: 0,
           }}
         >
-          {/* Inline SVG for interactivity (template_1.svg as example) */}
+          {/* Dynamically render the selected template's SVG with interactivity */}
           <div
             className="template-svg-container"
             style={{
@@ -190,100 +190,84 @@ export default function BygDinKage() {
               padding: "1.5vw",
             }}
           >
-            <svg
-              width="85%"
-              height="85%"
-              viewBox="0 0 403 347"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              style={{
-                display: "block",
-                padding: "0.5vw",
-                boxSizing: "border-box",
-              }}
-            >
-              <path
-                id="cake-1"
-                fill={getPathFill("cake-1", "white")}
-                stroke="black"
-                strokeWidth="2.5"
-                strokeDasharray={getStrokeDasharray("cake-1")}
-                d="M401.25 224.216C401.25 235.97 311.706 245.499 201.25 245.499C90.7929 245.499 1.25007 235.97 1.25007 224.216L1.25003 274.121L1.25 324.027C1.25 335.781 90.7928 345.31 201.25 345.31C311.706 345.31 401.25 335.781 401.25 324.027L401.25 224.216Z"
-                onClick={() => handleSvgSectionClick("cake-1")}
-                style={getHighlightStyle("cake-1")}
+            {template && template.svgUrl ? (
+              <SVGInteractive
+                svgUrl={template.svgUrl}
+                getPathFill={getPathFill}
+                getHighlightStyle={getHighlightStyle}
+                getStrokeDasharray={getStrokeDasharray}
+                handleSvgSectionClick={handleSvgSectionClick}
               />
-              <path
-                id="mousse-1"
-                fill={getPathFill("mousse-1", "white")}
-                stroke="black"
-                strokeWidth="2.5"
-                strokeDasharray={getStrokeDasharray("mousse-1")}
-                d="M401.25 124.216C401.25 135.97 311.706 145.499 201.25 145.499C90.7929 145.499 1.25007 135.97 1.25007 124.216L1.25003 174.121L1.25 224.027C1.25 235.781 90.7928 245.31 201.25 245.31C311.706 245.31 401.25 235.781 401.25 224.027L401.25 124.216Z"
-                onClick={() => handleSvgSectionClick("mousse-1")}
-                style={getHighlightStyle("mousse-1")}
-              />
-              <g
-                id="mousse-2"
-                style={getHighlightStyle("mousse-2")}
-                onClick={() => handleSvgSectionClick("mousse-2")}
-              >
-                <path
-                  d="M401.25 22.4988C401.25 34.2533 311.706 43.7821 201.25 43.7821C90.7928 43.7821 1.25 34.2533 1.25 22.4988V122.31C1.25 134.064 90.7928 143.593 201.25 143.593C311.706 143.593 401.25 134.064 401.25 122.31V22.4988Z"
-                  fill={getPathFill("mousse-2", "white")}
-                  stroke="black"
-                  strokeWidth="2.5"
-                  strokeDasharray={getStrokeDasharray("mousse-2")}
-                />
-                <path
-                  d="M201.25 43.7821C311.706 43.7821 401.25 34.2533 401.25 22.4988C401.25 10.7444 311.706 1.21558 201.25 1.21558C90.7928 1.21558 1.25 10.7444 1.25 22.4988C1.25 34.2533 90.7928 43.7821 201.25 43.7821Z"
-                  fill={getPathFill("mousse-2", "white")}
-                  stroke="black"
-                  strokeWidth="2.5"
-                  strokeDasharray={getStrokeDasharray("mousse-2")}
-                />
-              </g>
-            </svg>
+            ) : (
+              <div>Ingen skabelon valgt eller SVG mangler.</div>
+            )}
           </div>
         </section>
-
-        {/* Right: Recipe Panel */}
-        <aside className="recipe-panel">
-          <h2>Ingredienser</h2>
-
-          {selectedRecipes.length > 0 ? (
-            <div className="tabs">
-              <div className="tab-content">
-                {selectedRecipes.map((recipe) => (
-                  <div key={recipe.id} className="recipe-section">
-                    <h4>{recipe.name}</h4>
-                    <ul className="ingredients-table">
-                      {recipe.ingredients.map((ing, idx) => (
-                        <li key={idx}>
-                          <span>{ing.item}</span>
-                          <span className="amount">{ing.amount}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </div>
-          ) : (
-            <p className="empty-state">
-              Tilføj elementer for at se ingredienser
-            </p>
-          )}
-
-          <div className="recipe-actions">
-            <Link
-              to={selectedRecipes.length > 0 ? "/opskrift" : "#"}
-              className="btn-primary"
-            >
-              Gem opskrift
-            </Link>
-          </div>
-        </aside>
       </div>
     </div>
   );
+}
+
+// Helper component to render SVG with interactivity
+function SVGInteractive({
+  svgUrl,
+  getPathFill,
+  getHighlightStyle,
+  getStrokeDasharray,
+  handleSvgSectionClick,
+}) {
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+    container.innerHTML = "";
+    fetch(svgUrl)
+      .then((res) => res.text())
+      .then((svgText) => {
+        container.innerHTML = svgText;
+        const ids = [
+          "cake-1",
+          "cake-2",
+          "mousse-1",
+          "mousse-2",
+          "fill-1",
+          "fill-2",
+        ];
+        ids.forEach((id) => {
+          const el = container.querySelector(`#${id}`);
+          if (el) {
+            if (el.tagName === "g") {
+              el.querySelectorAll("path").forEach((p) => {
+                p.setAttribute("fill", getPathFill(id, p.getAttribute("fill")));
+                p.setAttribute(
+                  "stroke-dasharray",
+                  getStrokeDasharray(id) || "",
+                );
+              });
+            } else {
+              el.setAttribute("fill", getPathFill(id, el.getAttribute("fill")));
+              el.setAttribute("stroke-dasharray", getStrokeDasharray(id) || "");
+            }
+            const style = getHighlightStyle(id);
+            Object.entries(style).forEach(([k, v]) => {
+              el.style[k] = v;
+            });
+            el.onclick = () => handleSvgSectionClick(id);
+            el.style.cursor = "pointer";
+          }
+        });
+      });
+    return () => {
+      if (container) container.innerHTML = "";
+    };
+  }, [
+    svgUrl,
+    getPathFill,
+    getHighlightStyle,
+    getStrokeDasharray,
+    handleSvgSectionClick,
+  ]);
+
+  return <div ref={containerRef} style={{ width: "85%", height: "85%" }} />;
 }
